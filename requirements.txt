@@ -1,0 +1,10 @@
+streamlit
+tensorflow-cpu
+numpy
+pandas
+scikit-learn
+matplotlib
+opencv-python-headless
+pillow
+bcrypt
+fpdf2
